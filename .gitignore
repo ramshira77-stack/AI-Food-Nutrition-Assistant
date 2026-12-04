@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+rag/chroma_db/
+runs/
+*.pt
+food_dataset/
